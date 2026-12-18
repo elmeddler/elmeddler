@@ -1,13 +1,13 @@
-<p align="center"><img src="screenshots/icon.png" width="128" alt="elcapture icon"></p>
+<p align="center"><img src="screenshots/icon.png" width="128" alt="elmeddler icon"></p>
 
-<h1 align="center">elcapture</h1>
+<h1 align="center">elmeddler</h1>
 
 <p align="center">A native HTTPS debugging proxy for Mac.<br>
 See every request your apps make — pause it, change it, replay it as a real browser, or answer it yourself.</p>
 
-<p align="center"><a href="https://github.com/elcapture/elcapture/releases/latest/download/elcapture.dmg"><b>Download for Mac</b></a> · <a href="https://elcapture.com">elcapture.com</a> · <a href="https://github.com/elcapture/elcapture/issues/new/choose">Report a bug</a></p>
+<p align="center"><a href="https://github.com/elmeddler/elmeddler/releases/latest/download/elmeddler.dmg"><b>Download for Mac</b></a> · <a href="https://elmeddler.com">elmeddler.com</a> · <a href="https://github.com/elmeddler/elmeddler/issues/new/choose">Report a bug</a></p>
 
-![elcapture: traffic list with a decrypted JSON response](screenshots/elcapture-1.jpg)
+![elmeddler: traffic list with a decrypted JSON response](screenshots/elmeddler-1.jpg)
 
 This repository is for bug reports, feature requests, questions and release notes. The app's source code isn't published.
 
@@ -26,27 +26,27 @@ This repository is for bug reports, feature requests, questions and release note
 
 No account. Captured traffic stays on your Mac. No limits on rules.
 
-![AI model call with token counts and estimated cost](screenshots/elcapture-2.jpg)
+![AI model call with token counts and estimated cost](screenshots/elmeddler-2.jpg)
 
-![Rules: breakpoints, mocks, remote mapping and headers](screenshots/elcapture-3.jpg)
+![Rules: breakpoints, mocks, remote mapping and headers](screenshots/elmeddler-3.jpg)
 
 ## Install
 
 Requires a Mac with Apple Silicon and macOS 12 or later.
 
-1. [Download elcapture.dmg](https://github.com/elcapture/elcapture/releases/latest/download/elcapture.dmg), open it and drag elcapture into Applications.
-2. elcapture is signed and notarized by Apple, so it opens with a normal double-click.
-3. In elcapture, click **Install CA**, then turn on **System proxy**.
+1. [Download elmeddler.dmg](https://github.com/elmeddler/elmeddler/releases/latest/download/elmeddler.dmg), open it and drag elmeddler into Applications.
+2. elmeddler is signed and notarized by Apple, so it opens with a normal double-click.
+3. In elmeddler, click **Install CA**, then turn on **System proxy**.
 
-elcapture checks for new versions at launch and tells you when one is out.
+elmeddler checks for new versions at launch and tells you when one is out.
 
 ## Feedback
 
-- **Bugs and ideas:** [open an issue](https://github.com/elcapture/elcapture/issues/new/choose). The log helps: menu **elcapture → elcapture log (errors and diagnostics)**.
-- **Questions:** [Discussions](https://github.com/elcapture/elcapture/discussions).
+- **Bugs and ideas:** [open an issue](https://github.com/elmeddler/elmeddler/issues/new/choose). The log helps: menu **elmeddler → elmeddler log (errors and diagnostics)**.
+- **Questions:** [Discussions](https://github.com/elmeddler/elmeddler/discussions).
 - **Security issues:** please don't open a public issue; see [SECURITY.md](SECURITY.md).
-- **Anything else:** hello@elcapture.com
+- **Anything else:** hello@elmeddler.com
 
 ## Privacy
 
-elcapture sends nothing anywhere except a check for a newer version (to elcapture.com). History is stored in `~/Library/Application Support/elcapture` and can be encrypted.
+elmeddler sends nothing anywhere except a check for a newer version (to elmeddler.com). History is stored in `~/Library/Application Support/elmeddler` and can be encrypted.
